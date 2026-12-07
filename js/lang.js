@@ -365,6 +365,23 @@ Object.assign(translations.en, {
     skillsLearningIntro: "I am strengthening my development foundations while exploring web applications, Data and artificial intelligence technologies."
 });
 
+Object.assign(translations.fr, {
+ popeyeDescription: "Projet de conteneurisation d’une application multiservices avec Docker Compose dans un environnement Linux. Ce travail m’a permis de comprendre l’organisation et les échanges entre services.",
+ sysadminDescription: "Projet d’administration système sous Debian : découverte de la configuration de services SSH et DHCP, des réseaux et des principes de sécurité.",
+ shelfDescription: "Projet d’application en Java et JavaFX, mettant en pratique la programmation orientée objet et la conception d’une interface graphique.",
+ skillsSystems: "Premières pratiques de conteneurisation multiservices et d’administration système : Linux, SSH, DHCP, réseaux et sécurité.",
+ skillsJava: "Bases de Java, programmation orientée objet et interface graphique avec JavaFX dans le projet Return to Shelf.",
+ skillsLearningIntro: "Je consolide mes bases en systèmes d’information et développement, et explore les possibilités de l’intelligence artificielle et de l’automatisation."
+});
+Object.assign(translations.en, {
+ popeyeDescription: "A project containerizing a multi-service application with Docker Compose in a Linux environment. It helped me understand how services are organized and communicate.",
+ sysadminDescription: "A Debian system administration project exploring SSH and DHCP service configuration, networking and security principles.",
+ shelfDescription: "A Java and JavaFX application project putting object-oriented programming and graphical interface design into practice.",
+ skillsSystems: "Initial practice with multi-service containers and system administration: Linux, SSH, DHCP, networking and security.",
+ skillsJava: "Java fundamentals, object-oriented programming and a JavaFX graphical interface in the Return to Shelf project.",
+ skillsLearningIntro: "I am strengthening my information systems and development foundations while exploring artificial intelligence and automation."
+});
+
 /* ACTUALISE LES NOUVELLES TRADUCTIONS */
 changeLanguage(savedLanguage);
 
